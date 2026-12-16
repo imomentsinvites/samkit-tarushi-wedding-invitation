@@ -15,15 +15,6 @@ const EVENT_CATALOG = [
 ];
 const EVENTS = EVENT_CATALOG.filter(event => SITE_VARIANT.eventIds.includes(event.id));
 const VENUES = [
-  ...(SITE_VARIANT.eventIds.some(id => ['haldi', 'sangeet', 'wedding'].includes(id)) ? [{
-    name: 'Wyndham Garden',
-    area: [
-      ...(SITE_VARIANT.eventIds.includes('haldi') ? ['Hathbhara & Haldi – Poolside'] : []),
-      ...(SITE_VARIANT.eventIds.includes('sangeet') ? ['Sangeet – Grand Jubilation'] : []),
-      ...(SITE_VARIANT.eventIds.includes('wedding') ? ['Wedding venue'] : []),
-    ].join(' · '),
-    query: 'Wyndham Garden Delhi',
-  }] : []),
   ...(SITE_VARIANT.eventIds.includes('wedding') ? [{
     name: 'Antilia by Zion', area: 'Wedding venue', query: 'Antilia by Zion Delhi',
   }] : []),
